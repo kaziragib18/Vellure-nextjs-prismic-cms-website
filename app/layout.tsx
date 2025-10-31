@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Raleway } from "next/font/google";
 import localFont from "next/font/local";
 import "./globals.css";
+import { Footer } from "@/src/components/Footer";
+import { NavBar } from "@/src/components/Navbar";
 
 // Google font example
 const raleway = Raleway({
@@ -32,7 +34,15 @@ export default function RootLayout({
       lang="en"
       className={`${raleway.variable} ${gambarino.variable} antialiased`}
     >
-      <body>{children}</body>
+     
+      <body className="bg-neutral-900 text-white">
+         <main className="pt-14 md:pt-16">
+        <NavBar />
+      </main>
+        {children}
+
+        <Footer />
+      </body>
     </html>
   );
 }

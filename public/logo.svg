@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="Vellure Paris logo">
+  <text x="50%" y="42%" text-anchor="middle"
+        font-family="Playfair Display, Georgia, 'Times New Roman', serif"
+        font-weight="700"
+        font-size="120"
+        letter-spacing="2"
+        fill="#FFFFFF"
+        dominant-baseline="middle">
+    Vellure
+  </text>
+
+  <text x="50%" y="70%" text-anchor="middle"
+        font-family="Helvetica, Arial, sans-serif"
+        font-weight="400"
+        font-size="40"
+        letter-spacing="3"
+        fill="#FFFFFF"
+        dominant-baseline="middle">
+    Paris
+  </text>
+</svg>
