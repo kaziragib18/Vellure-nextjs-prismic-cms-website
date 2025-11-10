@@ -1,0 +1,25 @@
+[
+	{
+		"__TYPE__": "SharedSliceContent",
+		"variation": "default",
+		"primary": {
+			"eyebrow": {
+				"__TYPE__": "FieldContent",
+				"value": "compare",
+				"type": "Text"
+			},
+			"text": {
+				"__TYPE__": "StructuredTextContent",
+				"value": [
+					{
+						"type": "paragraph",
+						"content": {
+							"text": "Quis do pariatur excepteur pariatur incididunt enim sit laborum nulla cillum esse dolore ea et esse. Est voluptate incididunt officia eu elit sit ipsum laborum enim labore ut non dolor cupidatat ipsum."
+						}
+					}
+				]
+			}
+		},
+		"items": []
+	}
+]
